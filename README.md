@@ -5,7 +5,8 @@ StrikePulse watches crypto markets around the clock and alerts subscribers when 
 
 IM TELLLING YOU MAN.. THIS APP.. WILL TELL YOU THE TRUTH. $$$
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/FAeAp9MzPtk?si=XKs_jpAmC6vHDqmB" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+Let Future tell you the future. After using this app, "youll have a gang of bad bitches with you too.." ;D
+https://www.youtube.com/embed/FAeAp9MzPtk?si=XKs_jpAmC6vHDqmB
 
 ```
  Coinbase ─┐  WebSockets                ┌─ 9 detectors per candle close ─┐
