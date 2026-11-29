@@ -2,6 +2,11 @@
 
 StrikePulse watches crypto markets around the clock and alerts subscribers when a trend shifts, volume explodes, a whale moves or a token shows rug-pull signs. It delivers to **Telegram, Discord, email, phone push (ntfy) and signed webhooks**, and charges **$9.99 or $24.99/month through Stripe**. Its **Deep Analysis** page shows things other apps don't: odds from similar past moments, whale vs retail order flow, hour-by-weekday timing maps, price-target odds and money rotation.
 
+
+IM TELLLING YOU MAN.. THIS APP.. WILL TELL YOU THE TRUTH. $$$
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/FAeAp9MzPtk?si=XKs_jpAmC6vHDqmB" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 ```
  Coinbase ─┐  WebSockets                ┌─ 9 detectors per candle close ─┐
  Kraken   ─┼─► trades + book ─► candles ┤  EMA cross · volume spike ·    ├─► confluence score 0-100
