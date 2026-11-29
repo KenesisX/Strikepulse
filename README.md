@@ -2,6 +2,7 @@
 
 StrikePulse watches crypto markets around the clock and alerts subscribers when a trend shifts, volume explodes, a whale moves or a token shows rug-pull signs. It delivers to **Telegram, Discord, email, phone push (ntfy) and signed webhooks**, and when completed will have future pro versions with monthly or one time fees. Its **Deep Analysis** page shows things other apps don't: odds from similar past moments, whale vs retail order flow, hour-by-weekday timing maps, price-target odds and money rotation.
 
+💸💵💸⃤⛃ᯓ ✈︎💸💵💸⃤⛃ᯓ ✈︎💸💵💸⃤⛃ᯓ ✈︎💸💵💸⃤⛃ᯓ ✈︎💸💵💸⃤⛃ᯓ ✈︎💸💵💸⃤⛃ᯓ ✈︎💸💵💸⃤⛃ᯓ ✈︎💸💵💸⃤⛃ᯓ ✈︎💸💵💸⃤
 
 IM TELLLING YOU MAN.. THIS APP.. WILL TELL YOU THE TRUTH. $$$
 
