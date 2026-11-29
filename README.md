@@ -267,6 +267,5 @@ firmware, APK, watch app and extension.
   and Email Obfuscation (they inject scripts the strict security policy blocks), and add a cache rule
   to bypass `/api/*`.
 
-💸💵💸⃤⛃ᯓ ✈︎💸💵💸⃤⛃ᯓ ✈︎💸💵💸⃤⛃ᯓ ✈︎💸💵💸⃤⛃ᯓ ✈︎💸💵💸⃤⛃ᯓ ✈︎💸💵💸⃤⛃ᯓ ✈︎💸💵💸⃤⛃ᯓ ✈︎💸💵💸⃤⛃ᯓ ✈︎💸💵💸⃤⛃ᯓ ✈︎💸💵💸⃤⛃ᯓ ✈︎                                     
-                                                                             ./                                         
+💸💵💸⃤⛃ᯓ ✈︎💸💵💸⃤⛃ᯓ ✈︎💸💵💸⃤⛃ᯓ ✈︎💸💵💸⃤⛃ᯓ ✈︎💸💵💸⃤⛃ᯓ ✈︎💸💵💸⃤⛃ᯓ ✈︎💸💵💸⃤⛃ᯓ ✈︎💸💵💸⃤⛃ᯓ ✈︎💸💵💸⃤                                                                          
                                                                                                                 
